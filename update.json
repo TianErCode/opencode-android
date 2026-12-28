@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "openCodeVersion": "2.3.0",
-  "versionCode": 75,
-  "versionName": "1.4.8+oc2.3.0",
-  "apkUrl": "https://github.com/TianErCode/opencode-android/releases/download/v1.4.8/OpenCode-Android-1.4.8-oc2.3.0-arm64-v8a.apk",
-  "apkSha256": "eb645313acc0ff9ca7c71ed8f48625101d53a10e735cb1c6e98cb7e1edef83a3",
-  "apkSizeBytes": 257863124
+  "versionCode": 76,
+  "versionName": "1.4.9+oc2.3.0",
+  "apkUrl": "https://github.com/TianErCode/opencode-android/releases/download/v1.4.9/OpenCode-Android-1.4.9-oc2.3.0-arm64-v8a.apk",
+  "apkSha256": "6dc086a802dc5ef6783f08b2d1a0e13cc01c298fac28f6853518fa79407249f4",
+  "apkSizeBytes": 257878982
 }
